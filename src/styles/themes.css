@@ -1,0 +1,61 @@
+/**
+ * 라이트/다크 모드 테마 변수 정의
+ * CSS 변수를 사용하여 테마 전환 지원
+ */
+
+:root {
+  /* 라이트 모드 기본 색상 */
+  --background: #ffffff;
+  --card-background: #ffffff;
+  --text-primary: #213547;
+  --text-secondary: #6b7280;
+  --border-color: #e5e7eb;
+  --input-background: #ffffff;
+  --disabled-background: #f3f4f6;
+  --log-background: #f9fafb;
+  --message-background: #ffffff;
+  --message-hover-background: #f9fafb;
+  --button-secondary-background: #f3f4f6;
+  --button-secondary-hover: #e5e7eb;
+  --scrollbar-track: #f3f4f6;
+  --scrollbar-thumb: #d1d5db;
+  --scrollbar-thumb-hover: #9ca3af;
+  --primary-color: #646cff;
+  --primary-hover: #535bf2;
+  --danger-color: #ef4444;
+  --danger-hover: #dc2626;
+  --status-connected: #10b981;
+  --status-disconnected: #6b7280;
+  --status-connecting: #f59e0b;
+  --status-error: #ef4444;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* 다크 모드 색상 */
+    --background: #1a1a1a;
+    --card-background: #242424;
+    --text-primary: rgba(255, 255, 255, 0.87);
+    --text-secondary: rgba(255, 255, 255, 0.6);
+    --border-color: #3a3a3a;
+    --input-background: #2a2a2a;
+    --disabled-background: #1f1f1f;
+    --log-background: #1f1f1f;
+    --message-background: #2a2a2a;
+    --message-hover-background: #333333;
+    --button-secondary-background: #3a3a3a;
+    --button-secondary-hover: #4a4a4a;
+    --scrollbar-track: #2a2a2a;
+    --scrollbar-thumb: #4a4a4a;
+    --scrollbar-thumb-hover: #5a5a5a;
+    --primary-color: #646cff;
+    --primary-hover: #747bff;
+    --danger-color: #ef4444;
+    --danger-hover: #f87171;
+    --status-connected: #10b981;
+    --status-disconnected: #6b7280;
+    --status-connecting: #f59e0b;
+    --status-error: #ef4444;
+  }
+}
+
